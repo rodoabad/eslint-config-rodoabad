@@ -25,6 +25,7 @@
   },
   "dependencies": {
     "@babel/eslint-parser": "^7.23.3",
+    "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-react": "^7.33.2",
     "eslint-plugin-sorting": "^0.4.1"
   },
